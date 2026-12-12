@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorldWeaver"
+  short_description: "Derive story-specific skills for long-form fiction"
+  default_prompt: "Use $worldweaver to turn my story brief into local planning, writing, and review skills."
